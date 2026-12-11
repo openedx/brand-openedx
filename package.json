@@ -13,7 +13,7 @@
     "build-tokens": "make build-tokens",
     "build-scss": "make build-scss",
     "prepack": "make build",
-    "watch:build": "nodemon --ignore dist -x \"make build\"",
+    "watch:build": "nodemon --exec 'make build'",
     "clean": "make clean",
     "paragon:help": "paragon help"
   },
