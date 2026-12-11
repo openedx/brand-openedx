@@ -1,0 +1,10 @@
+{
+  "watch": [
+    "."
+  ],
+  "ext": "json,scss,css,svg,png,ico",
+  "ignore": [
+    "dist/**",
+    "paragon/build/**"
+  ]
+}
