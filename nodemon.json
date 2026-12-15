@@ -6,5 +6,6 @@
   "ignore": [
     "dist/**",
     "paragon/build/**"
-  ]
+  ],
+  "runOnChangeOnly": true
 }
